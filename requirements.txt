@@ -5,3 +5,4 @@ pandas
 numpy
 sentence-transformers
 matplotlib
+transformers>=4.51.0
